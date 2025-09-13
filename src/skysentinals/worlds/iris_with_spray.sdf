@@ -1,0 +1,564 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="map">
+    <physics name="1ms" type="ignore">
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <plugin filename="gz-sim-physics-system"
+      name="gz::sim::systems::Physics">
+    </plugin>
+    <plugin
+      filename="gz-sim-sensors-system"
+      name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-user-commands-system"
+      name="gz::sim::systems::UserCommands">
+    </plugin>
+    <plugin filename="gz-sim-scene-broadcaster-system"
+      name="gz::sim::systems::SceneBroadcaster">
+    </plugin>
+    <plugin filename="gz-sim-air-pressure-system"
+      name="gz::sim::systems::AirPressure">
+    </plugin>
+    <plugin filename="gz-sim-air-speed-system"
+      name="gz::sim::systems::AirSpeed">
+    </plugin>
+    <plugin filename="gz-sim-altimeter-system"
+      name="gz::sim::systems::Altimeter">
+    </plugin>
+    <plugin filename="gz-sim-imu-system"
+      name="gz::sim::systems::Imu">
+    </plugin>
+    <plugin filename="gz-sim-magnetometer-system"
+      name="gz::sim::systems::Magnetometer">
+    </plugin>
+    <plugin filename="gz-sim-navsat-system"
+      name="gz::sim::systems::NavSat">
+    </plugin>
+
+    <scene>
+      <ambient>1.0 1.0 1.0</ambient>
+      <background>0.8 0.8 0.8</background>
+      <sky></sky>
+    </scene>
+
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 10 0 0 0</pose>
+      <diffuse>0.8 0.8 0.8 1</diffuse>
+      <specular>0.8 0.8 0.8 1</specular>
+      <attenuation>
+        <range>1000</range>
+        <constant>0.9</constant>
+        <linear>0.01</linear>
+        <quadratic>0.001</quadratic>
+      </attenuation>
+      <direction>-0.5 0.1 -0.9</direction>
+    </light>
+
+    <spherical_coordinates>
+      <latitude_deg>-35.3632621</latitude_deg>
+      <longitude_deg>149.1652374</longitude_deg>
+      <elevation>10.0</elevation>
+      <heading_deg>0</heading_deg>
+      <surface_model>EARTH_WGS84</surface_model>
+    </spherical_coordinates>
+
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry>
+            <plane>
+              <normal>0.0 0.0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+        </collision>
+        <visual name="visual">
+          <geometry>
+            <plane>
+              <normal>0.0 0.0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0.8 1</ambient>
+            <diffuse>0.8 0.8 0.8 1</diffuse>
+            <specular>0.8 0.8 0.8 1</specular>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <include>
+      <uri>package://skysentinals/models/iris_with_spray_drone</uri>
+      <pose degrees="true">-2.79 0 0.195 0 0 0</pose>
+    </include>
+
+     <model name="sphere_ball_1">
+      <static>false</static>
+      <link name="ball_link_1">
+        <pose>0 2 0.5 0 0 0</pose>
+        <collision name="collision_1">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_1">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0 1</ambient>
+            <diffuse>0.8 0.8 0 1</diffuse>
+            <specular>0.5 0.5 0.2 1</specular>
+            <emissive>0.3 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Second Ball -->
+    <model name="sphere_ball_2">
+      <static>false</static>
+      <link name="ball_link_2">
+        <pose>2 2 0.5 0 0 0</pose>
+        <collision name="collision_2">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_2">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_3">
+      <static>false</static>
+      <link name="ball_link_3">
+        <pose>4 2 0.5 0 0 0</pose>
+        <collision name="collision_3">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_3">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_4">
+      <static>false</static>
+      <link name="ball_link_4">
+        <pose>6 2 0.5 0 0 0</pose>
+        <collision name="collision_4">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_4">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0 1</ambient>
+            <diffuse>0.8 0.8 0 1</diffuse>
+            <specular>0.5 0.5 0.2 1</specular>
+            <emissive>0.3 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+    
+    <model name="sphere_ball_5">
+      <static>false</static>
+      <link name="ball_link_5">
+        <pose>6 0 0.5 0 0 0</pose>
+        <collision name="collision_5">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_5">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_6">
+      <static>false</static>
+      <link name="ball_link_6">
+        <pose>4 0 0.5 0 0 0</pose>
+        <collision name="collision_6">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_6">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0 1</ambient>
+            <diffuse>0.8 0.8 0 1</diffuse>
+            <specular>0.5 0.5 0.2 1</specular>
+            <emissive>0.3 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_7">
+      <static>false</static>
+      <link name="ball_link_7">
+        <pose>2 0 0.5 0 0 0</pose>
+        <collision name="collision_7">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_7">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_8">
+      <static>false</static>
+      <link name="ball_link_8">
+        <pose>0 0 0.5 0 0 0</pose>
+        <collision name="collision_8">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_8">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_9">
+      <static>false</static>
+      <link name="ball_link_9">
+        <pose>0 -2 0.5 0 0 0</pose>
+        <collision name="collision_9">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_9">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0 1</ambient>
+            <diffuse>0.8 0.8 0 1</diffuse>
+            <specular>0.5 0.5 0.2 1</specular>
+            <emissive>0.3 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_10">
+      <static>false</static>
+      <link name="ball_link_10">
+        <pose>2 -2 0.5 0 0 0</pose>
+        <collision name="collision_10">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_10">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_11">
+      <static>false</static>
+      <link name="ball_link_11">
+        <pose>4 -2 0.5 0 0 0</pose>
+        <collision name="collision_11">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_11">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_12">
+      <static>false</static>
+      <link name="ball_link_12">
+        <pose>6 -2 0.5 0 0 0</pose>
+        <collision name="collision_12">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_12">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0 1</ambient>
+            <diffuse>0.8 0.8 0 1</diffuse>
+            <specular>0.5 0.5 0.2 1</specular>
+            <emissive>0.3 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+     <model name="sphere_ball_13">
+      <static>false</static>
+      <link name="ball_link_13">
+        <pose>6 -4 0.5 0 0 0</pose>
+        <collision name="collision_13">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_13">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_14">
+      <static>false</static>
+      <link name="ball_link_14">
+        <pose>4 -4 0.5 0 0 0</pose>
+        <collision name="collision_14">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_14">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_15">
+      <static>false</static>
+      <link name="ball_link_15">
+        <pose>2 -4 0.5 0 0 0</pose>
+        <collision name="collision_15">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_15">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0 1</ambient>
+            <diffuse>0.8 0.8 0 1</diffuse>
+            <specular>0.5 0.5 0.2 1</specular>
+            <emissive>0.3 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_16">
+      <static>false</static>
+      <link name="ball_link_16">
+        <pose>0 -4 0.5 0 0 0</pose>
+        <collision name="collision_16">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_16">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_17">
+      <static>false</static>
+      <link name="ball_link_17">
+        <pose>0 -6 0.5 0 0 0</pose>
+        <collision name="collision_17">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_17">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_18">
+      <static>false</static>
+      <link name="ball_link_18">
+        <pose>2 -6 0.5 0 0 0</pose>
+        <collision name="collision_18">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_18">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0.8 0.8 0 1</ambient>
+            <diffuse>0.8 0.8 0 1</diffuse>
+            <specular>0.5 0.5 0.2 1</specular>
+            <emissive>0.3 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_19">
+      <static>false</static>
+      <link name="ball_link_19">
+        <pose>4 -6 0.5 0 0 0</pose>
+        <collision name="collision_19">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_19">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="sphere_ball_20">
+      <static>false</static>
+      <link name="ball_link_20">
+        <pose>6 -6 0.5 0 0 0</pose>
+        <collision name="collision_20">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+        </collision>
+        <visual name="visual_20">
+          <geometry>
+            <sphere><radius>0.5</radius></sphere>
+          </geometry>
+          <material>
+            <ambient>0 0.8 0 1</ambient>
+            <diffuse>0 0.8 0 1</diffuse>
+            <specular>0 0.5 0.2 1</specular>
+            <emissive>0 0.3 0 1</emissive>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>

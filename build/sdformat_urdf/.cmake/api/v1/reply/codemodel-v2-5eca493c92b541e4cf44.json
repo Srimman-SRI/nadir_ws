@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-RelWithDebInfo-4abee6f79bdf07796f90.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "sdformat_urdf",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "sdformat_urdf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sdformat_urdf-RelWithDebInfo-9b3b33616aad6c3065d6.json",
+					"name" : "sdformat_urdf",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sdformat_urdf_plugin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sdformat_urdf_plugin-RelWithDebInfo-dc3e64c904c89ee93a56.json",
+					"name" : "sdformat_urdf_plugin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "sdformat_urdf_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-sdformat_urdf_uninstall-RelWithDebInfo-ec17309eb26e82ad3e10.json",
+					"name" : "sdformat_urdf_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-RelWithDebInfo-8c87a1a6e2e113c1a8af.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/srimmanmaheswaran/nidar_ws/build/sdformat_urdf",
+		"source" : "/Users/srimmanmaheswaran/nidar_ws/src/sdformat_urdf/sdformat_urdf"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

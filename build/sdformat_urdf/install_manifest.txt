@@ -1,0 +1,3 @@
+/Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/lib/libsdformat_urdf.dylib
+/Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdf-exportExport.cmake
+/Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdf-exportExport-relwithdebinfo.cmake

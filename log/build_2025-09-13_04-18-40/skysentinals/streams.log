@@ -1,0 +1,43 @@
+[3.206s] Invoking command in '/Users/srimmanmaheswaran/nidar_ws/build/skysentinals': PYTHONPATH=/Users/srimmanmaheswaran/nidar_ws/build/skysentinals/prefix_override:/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/srimmanmaheswaran/nidar_ws/install/skysentinals/lib/python3.11/site-packages:${PYTHONPATH} SHLVL=2 _=/usr/bin/env /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/build --no-deps symlink_data
+[4.092s] running develop
+[4.265s] running egg_info
+[4.265s] creating skysentinals.egg-info
+[4.265s] writing skysentinals.egg-info/PKG-INFO
+[4.265s] writing dependency_links to skysentinals.egg-info/dependency_links.txt
+[4.265s] writing entry points to skysentinals.egg-info/entry_points.txt
+[4.265s] writing requirements to skysentinals.egg-info/requires.txt
+[4.265s] writing top-level names to skysentinals.egg-info/top_level.txt
+[4.266s] writing manifest file 'skysentinals.egg-info/SOURCES.txt'
+[4.267s] reading manifest file 'skysentinals.egg-info/SOURCES.txt'
+[4.267s] writing manifest file 'skysentinals.egg-info/SOURCES.txt'
+[4.270s] running build_ext
+[4.270s] Creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/lib/python3.11/site-packages/skysentinals.egg-link (link to .)
+[4.270s] 
+[4.270s] Installed /Users/srimmanmaheswaran/nidar_ws/build/skysentinals
+[4.270s] running symlink_data
+[4.270s] creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/ament_index
+[4.270s] creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/ament_index/resource_index
+[4.270s] creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/ament_index/resource_index/packages
+[4.270s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/resource/skysentinals -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/ament_index/resource_index/packages
+[4.270s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/package.xml -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals
+[4.270s] creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/launch
+[4.270s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/launch/iris.launch.py -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/launch
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/launch/iris_first_world.launch.py -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/launch
+[4.271s] creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models
+[4.271s] creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/model.sdf -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/model.config -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/meshes/iris_prop_cw.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/meshes/iris_prop_ccw.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/meshes/iris.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+[4.271s] creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/model.sdf -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/model.config -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/meshes/camera_enclosure.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/meshes/base_plate.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/meshes/yaw_arm.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/meshes/roll_arm.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+[4.271s] creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_spray_drone
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_spray_drone/model.sdf -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_spray_drone
+[4.271s] symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_spray_drone/model.config -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_spray_drone
+[4.287s] Invoked command in '/Users/srimmanmaheswaran/nidar_ws/build/skysentinals' returned '0': PYTHONPATH=/Users/srimmanmaheswaran/nidar_ws/build/skysentinals/prefix_override:/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/srimmanmaheswaran/nidar_ws/install/skysentinals/lib/python3.11/site-packages:${PYTHONPATH} SHLVL=2 _=/usr/bin/env /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/build --no-deps symlink_data

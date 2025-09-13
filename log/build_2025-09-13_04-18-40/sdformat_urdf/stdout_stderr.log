@@ -1,0 +1,150 @@
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- The C compiler identification is AppleClang 16.0.0.16000026
+-- The CXX compiler identification is AppleClang 16.0.0.16000026
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake_ros: 0.10.0 (/Users/srimmanmaheswaran/humble-ros2/install/ament_cmake_ros/share/ament_cmake_ros/cmake)
+-- Found Python3: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 (found version "3.11.0") found components: Interpreter
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found pluginlib: 5.1.1 (/Users/srimmanmaheswaran/humble-ros2/install/pluginlib/share/pluginlib/cmake)
+-- Found TinyXML2 via Config file: /opt/homebrew/lib/cmake/tinyxml2
+-- Found urdf_parser_plugin: 2.6.1 (/Users/srimmanmaheswaran/humble-ros2/install/urdf_parser_plugin/share/urdf_parser_plugin/cmake)
+-- Found TinyXML2 via Config file: /opt/homebrew/lib/cmake/tinyxml2
+-- Looking for sdformat14 -- found version 14.8.0
+-- Searching for dependencies of sdformat14
+-- Found TinyXML2 via Config file: /opt/homebrew/lib/cmake/tinyxml2
+-- Looking for gz-math7 -- found version 7.5.2
+-- Searching for dependencies of gz-math7
+-- Looking for gz-utils2 -- found version 2.2.1
+-- Searching for dependencies of gz-utils2
+-- Looking for gz-utils2 -- found version 2.2.1
+-- Searching for dependencies of gz-utils2
+-- Searching for <gz-utils2> component [cli]
+-- Looking for gz-utils2-cli -- found version 2.2.1
+-- Searching for dependencies of gz-utils2-cli
+-- Compiling against Gazebo Harmonic (libSDFormat 14)
+-- Configuring done (17.5s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    UAGENT_LOGGER_PROFILE
+    UAGENT_SOCKETCAN_PROFILE
+    UAGENT_USE_SYSTEM_FASTCDR
+    UAGENT_USE_SYSTEM_FASTDDS
+    UAGENT_USE_SYSTEM_LOGGER
+
+
+-- Build files have been written to: /Users/srimmanmaheswaran/nidar_ws/build/sdformat_urdf
+[ 25%] Building CXX object CMakeFiles/sdformat_urdf.dir/src/sdformat_urdf.cpp.o
+/Users/srimmanmaheswaran/nidar_ws/src/sdformat_urdf/sdformat_urdf/src/sdformat_urdf.cpp:118:35: warning: 'ChildLinkName' is deprecated [-Wdeprecated-declarations]
+  118 |       if (sdf_joint && sdf_joint->ChildLinkName() == sdf_link->Name()) {
+      |                                   ^
+/opt/homebrew/include/gz/sdformat14/sdf/Joint.hh:145:13: note: 'ChildLinkName' has been explicitly marked deprecated here
+  145 |     public: GZ_DEPRECATED(13) const std::string &ChildLinkName() const;
+      |             ^
+/opt/homebrew/include/gz/math7/gz/math/Export.hh:60:32: note: expanded from macro 'GZ_DEPRECATED'
+   60 | #define GZ_DEPRECATED(version) GZ_DEPRECATED_ALL_VERSIONS
+      |                                ^
+/opt/homebrew/include/gz/math7/gz/math/detail/Export.hh:25:54: note: expanded from macro 'GZ_DEPRECATED_ALL_VERSIONS'
+   25 | #  define GZ_DEPRECATED_ALL_VERSIONS __attribute__ ((__deprecated__))
+      |                                                      ^
+/Users/srimmanmaheswaran/nidar_ws/src/sdformat_urdf/sdformat_urdf/src/sdformat_urdf.cpp:215:22: warning: 'ParentLinkName' is deprecated [-Wdeprecated-declarations]
+  215 |       if (sdf_joint->ParentLinkName() == sdf_parent_link->Name()) {
+      |                      ^
+/opt/homebrew/include/gz/sdformat14/sdf/Joint.hh:135:13: note: 'ParentLinkName' has been explicitly marked deprecated here
+  135 |     public: GZ_DEPRECATED(13) const std::string &ParentLinkName() const;
+      |             ^
+/opt/homebrew/include/gz/math7/gz/math/Export.hh:60:32: note: expanded from macro 'GZ_DEPRECATED'
+   60 | #define GZ_DEPRECATED(version) GZ_DEPRECATED_ALL_VERSIONS
+      |                                ^
+/opt/homebrew/include/gz/math7/gz/math/detail/Export.hh:25:54: note: expanded from macro 'GZ_DEPRECATED_ALL_VERSIONS'
+   25 | #  define GZ_DEPRECATED_ALL_VERSIONS __attribute__ ((__deprecated__))
+      |                                                      ^
+/Users/srimmanmaheswaran/nidar_ws/src/sdformat_urdf/sdformat_urdf/src/sdformat_urdf.cpp:272:29: warning: 'ChildLinkName' is deprecated [-Wdeprecated-declarations]
+  272 |       } else if (sdf_joint->ChildLinkName() == sdf_parent_link->Name()) {
+      |                             ^
+/opt/homebrew/include/gz/sdformat14/sdf/Joint.hh:145:13: note: 'ChildLinkName' has been explicitly marked deprecated here
+  145 |     public: GZ_DEPRECATED(13) const std::string &ChildLinkName() const;
+      |             ^
+/opt/homebrew/include/gz/math7/gz/math/Export.hh:60:32: note: expanded from macro 'GZ_DEPRECATED'
+   60 | #define GZ_DEPRECATED(version) GZ_DEPRECATED_ALL_VERSIONS
+      |                                ^
+/opt/homebrew/include/gz/math7/gz/math/detail/Export.hh:25:54: note: expanded from macro 'GZ_DEPRECATED_ALL_VERSIONS'
+   25 | #  define GZ_DEPRECATED_ALL_VERSIONS __attribute__ ((__deprecated__))
+      |                                                      ^
+/Users/srimmanmaheswaran/nidar_ws/src/sdformat_urdf/sdformat_urdf/src/sdformat_urdf.cpp:576:43: warning: 'ChildLinkName' is deprecated [-Wdeprecated-declarations]
+  576 |   urdf_joint->child_link_name = sdf_joint.ChildLinkName();
+      |                                           ^
+/opt/homebrew/include/gz/sdformat14/sdf/Joint.hh:145:13: note: 'ChildLinkName' has been explicitly marked deprecated here
+  145 |     public: GZ_DEPRECATED(13) const std::string &ChildLinkName() const;
+      |             ^
+/opt/homebrew/include/gz/math7/gz/math/Export.hh:60:32: note: expanded from macro 'GZ_DEPRECATED'
+   60 | #define GZ_DEPRECATED(version) GZ_DEPRECATED_ALL_VERSIONS
+      |                                ^
+/opt/homebrew/include/gz/math7/gz/math/detail/Export.hh:25:54: note: expanded from macro 'GZ_DEPRECATED_ALL_VERSIONS'
+   25 | #  define GZ_DEPRECATED_ALL_VERSIONS __attribute__ ((__deprecated__))
+      |                                                      ^
+/Users/srimmanmaheswaran/nidar_ws/src/sdformat_urdf/sdformat_urdf/src/sdformat_urdf.cpp:577:44: warning: 'ParentLinkName' is deprecated [-Wdeprecated-declarations]
+  577 |   urdf_joint->parent_link_name = sdf_joint.ParentLinkName();
+      |                                            ^
+/opt/homebrew/include/gz/sdformat14/sdf/Joint.hh:135:13: note: 'ParentLinkName' has been explicitly marked deprecated here
+  135 |     public: GZ_DEPRECATED(13) const std::string &ParentLinkName() const;
+      |             ^
+/opt/homebrew/include/gz/math7/gz/math/Export.hh:60:32: note: expanded from macro 'GZ_DEPRECATED'
+   60 | #define GZ_DEPRECATED(version) GZ_DEPRECATED_ALL_VERSIONS
+      |                                ^
+/opt/homebrew/include/gz/math7/gz/math/detail/Export.hh:25:54: note: expanded from macro 'GZ_DEPRECATED_ALL_VERSIONS'
+   25 | #  define GZ_DEPRECATED_ALL_VERSIONS __attribute__ ((__deprecated__))
+      |                                                      ^
+5 warnings generated.
+[ 50%] Linking CXX shared library libsdformat_urdf.dylib
+[ 50%] Built target sdformat_urdf
+[ 75%] Building CXX object CMakeFiles/sdformat_urdf_plugin.dir/src/sdformat_urdf_plugin.cpp.o
+[100%] Linking CXX shared library libsdformat_urdf_plugin.dylib
+[100%] Built target sdformat_urdf_plugin
+-- Install configuration: "RelWithDebInfo"
+-- Execute custom install script
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/lib/libsdformat_urdf_plugin.dylib
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/include/sdformat_urdf/sdformat_urdf.hpp
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/include/sdformat_urdf/visibility_control.hpp
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/library_path.sh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/library_path.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf//sdformat_urdf_plugin.xml
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/ament_index/resource_index/package_run_dependencies/sdformat_urdf
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/ament_index/resource_index/parent_prefix_path/sdformat_urdf
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/ament_prefix_path.sh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/ament_prefix_path.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/path.sh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/path.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/local_setup.bash
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/local_setup.sh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/local_setup.zsh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/local_setup.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/package.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/ament_index/resource_index/packages/sdformat_urdf
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/ament_index/resource_index/urdf_parser_plugin__pluginlib__plugin/sdformat_urdf
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdfConfig.cmake
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdfConfig-version.cmake
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/package.xml
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/lib/libsdformat_urdf.dylib
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdf-exportExport.cmake
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdf-exportExport-relwithdebinfo.cmake

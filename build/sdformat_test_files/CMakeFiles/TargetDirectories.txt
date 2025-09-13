@@ -1,0 +1,6 @@
+/Users/srimmanmaheswaran/nidar_ws/build/sdformat_test_files/CMakeFiles/edit_cache.dir
+/Users/srimmanmaheswaran/nidar_ws/build/sdformat_test_files/CMakeFiles/rebuild_cache.dir
+/Users/srimmanmaheswaran/nidar_ws/build/sdformat_test_files/CMakeFiles/list_install_components.dir
+/Users/srimmanmaheswaran/nidar_ws/build/sdformat_test_files/CMakeFiles/install.dir
+/Users/srimmanmaheswaran/nidar_ws/build/sdformat_test_files/CMakeFiles/install/local.dir
+/Users/srimmanmaheswaran/nidar_ws/build/sdformat_test_files/CMakeFiles/install/strip.dir

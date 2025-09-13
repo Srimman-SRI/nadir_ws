@@ -1,0 +1,41 @@
+running develop
+running egg_info
+creating skysentinals.egg-info
+writing skysentinals.egg-info/PKG-INFO
+writing dependency_links to skysentinals.egg-info/dependency_links.txt
+writing entry points to skysentinals.egg-info/entry_points.txt
+writing requirements to skysentinals.egg-info/requires.txt
+writing top-level names to skysentinals.egg-info/top_level.txt
+writing manifest file 'skysentinals.egg-info/SOURCES.txt'
+reading manifest file 'skysentinals.egg-info/SOURCES.txt'
+writing manifest file 'skysentinals.egg-info/SOURCES.txt'
+running build_ext
+Creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/lib/python3.11/site-packages/skysentinals.egg-link (link to .)
+
+Installed /Users/srimmanmaheswaran/nidar_ws/build/skysentinals
+running symlink_data
+creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/ament_index
+creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/ament_index/resource_index
+creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/ament_index/resource_index/packages
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/resource/skysentinals -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/ament_index/resource_index/packages
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/package.xml -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals
+creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/launch
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/launch/iris.launch.py -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/launch
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/launch/iris_first_world.launch.py -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/launch
+creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models
+creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/model.sdf -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/model.config -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/meshes/iris_prop_cw.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/meshes/iris_prop_ccw.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_standoffs/meshes/iris.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_standoffs
+creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/model.sdf -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/model.config -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/meshes/camera_enclosure.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/meshes/base_plate.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/meshes/yaw_arm.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/gimbal_small_3d/meshes/roll_arm.dae -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/gimbal_small_3d
+creating /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_spray_drone
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_spray_drone/model.sdf -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_spray_drone
+symbolically linking /Users/srimmanmaheswaran/nidar_ws/build/skysentinals/models/iris_with_spray_drone/model.config -> /Users/srimmanmaheswaran/nidar_ws/install/skysentinals/share/skysentinals/models/iris_with_spray_drone

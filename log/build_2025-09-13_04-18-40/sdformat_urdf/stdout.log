@@ -1,0 +1,70 @@
+-- The C compiler identification is AppleClang 16.0.0.16000026
+-- The CXX compiler identification is AppleClang 16.0.0.16000026
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake_ros: 0.10.0 (/Users/srimmanmaheswaran/humble-ros2/install/ament_cmake_ros/share/ament_cmake_ros/cmake)
+-- Found Python3: /Library/Frameworks/Python.framework/Versions/3.11/bin/python3 (found version "3.11.0") found components: Interpreter
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found pluginlib: 5.1.1 (/Users/srimmanmaheswaran/humble-ros2/install/pluginlib/share/pluginlib/cmake)
+-- Found TinyXML2 via Config file: /opt/homebrew/lib/cmake/tinyxml2
+-- Found urdf_parser_plugin: 2.6.1 (/Users/srimmanmaheswaran/humble-ros2/install/urdf_parser_plugin/share/urdf_parser_plugin/cmake)
+-- Found TinyXML2 via Config file: /opt/homebrew/lib/cmake/tinyxml2
+-- Looking for sdformat14 -- found version 14.8.0
+-- Searching for dependencies of sdformat14
+-- Found TinyXML2 via Config file: /opt/homebrew/lib/cmake/tinyxml2
+-- Looking for gz-math7 -- found version 7.5.2
+-- Searching for dependencies of gz-math7
+-- Looking for gz-utils2 -- found version 2.2.1
+-- Searching for dependencies of gz-utils2
+-- Looking for gz-utils2 -- found version 2.2.1
+-- Searching for dependencies of gz-utils2
+-- Searching for <gz-utils2> component [cli]
+-- Looking for gz-utils2-cli -- found version 2.2.1
+-- Searching for dependencies of gz-utils2-cli
+-- Compiling against Gazebo Harmonic (libSDFormat 14)
+-- Configuring done (17.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/srimmanmaheswaran/nidar_ws/build/sdformat_urdf
+[ 25%] Building CXX object CMakeFiles/sdformat_urdf.dir/src/sdformat_urdf.cpp.o
+[ 50%] Linking CXX shared library libsdformat_urdf.dylib
+[ 50%] Built target sdformat_urdf
+[ 75%] Building CXX object CMakeFiles/sdformat_urdf_plugin.dir/src/sdformat_urdf_plugin.cpp.o
+[100%] Linking CXX shared library libsdformat_urdf_plugin.dylib
+[100%] Built target sdformat_urdf_plugin
+-- Install configuration: "RelWithDebInfo"
+-- Execute custom install script
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/lib/libsdformat_urdf_plugin.dylib
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/include/sdformat_urdf/sdformat_urdf.hpp
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/include/sdformat_urdf/visibility_control.hpp
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/library_path.sh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/library_path.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf//sdformat_urdf_plugin.xml
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/ament_index/resource_index/package_run_dependencies/sdformat_urdf
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/ament_index/resource_index/parent_prefix_path/sdformat_urdf
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/ament_prefix_path.sh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/ament_prefix_path.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/path.sh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/environment/path.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/local_setup.bash
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/local_setup.sh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/local_setup.zsh
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/local_setup.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/package.dsv
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/ament_index/resource_index/packages/sdformat_urdf
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/ament_index/resource_index/urdf_parser_plugin__pluginlib__plugin/sdformat_urdf
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdfConfig.cmake
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdfConfig-version.cmake
+-- Symlinking: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/package.xml
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/lib/libsdformat_urdf.dylib
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdf-exportExport.cmake
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_urdf/share/sdformat_urdf/cmake/sdformat_urdf-exportExport-relwithdebinfo.cmake

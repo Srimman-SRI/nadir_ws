@@ -1,0 +1,202 @@
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- The C compiler identification is AppleClang 16.0.0.16000026
+-- The CXX compiler identification is AppleClang 16.0.0.16000026
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (10.6s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+    CMAKE_MACOSX_RPATH
+    UAGENT_LOGGER_PROFILE
+    UAGENT_SOCKETCAN_PROFILE
+    UAGENT_USE_SYSTEM_FASTCDR
+    UAGENT_USE_SYSTEM_FASTDDS
+    UAGENT_USE_SYSTEM_LOGGER
+
+
+-- Build files have been written to: /Users/srimmanmaheswaran/nidar_ws/build/sdformat_test_files
+-- Install configuration: "RelWithDebInfo"
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_box
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_box/geometry_box.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_box/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_cylinder
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_cylinder/geometry_cylinder.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_cylinder/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_heightmap
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_heightmap/heightmap.png
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_heightmap/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_heightmap/geometry_heightmap.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_collada
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_collada/geometry_mesh_collada.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_collada/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_collada/torus.dae
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_obj
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_obj/torus.obj
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_obj/geometry_mesh_obj.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_obj/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_obj/torus.mtl
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_scaled
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_scaled/torus.stl
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_scaled/geometry_mesh_scaled.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_scaled/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_stl
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_stl/torus.stl
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_stl/geometry_mesh_stl.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_mesh_stl/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_plane
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_plane/geometry_plane.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_plane/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_sphere
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_sphere/geometry_sphere.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/geometry_sphere/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_chain
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_chain/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_chain/graph_chain.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_chain_non_canonical_root
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_chain_non_canonical_root/graph_chain_non_canonical_root.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_chain_non_canonical_root/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_four_bar
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_four_bar/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_four_bar/graph_four_bar.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_loop
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_loop/graph_loop.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_loop/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_tree
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_tree/graph_tree.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_tree/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_tree_non_canonical_root
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_tree_non_canonical_root/graph_tree_non_canonical_root.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/graph_tree_non_canonical_root/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_ball
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_ball/joint_ball.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_ball/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_continuous
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_continuous/joint_continuous.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_continuous/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_fixed
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_fixed/joint_fixed.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_fixed/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_gearbox
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_gearbox/joint_gearbox.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_gearbox/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_prismatic
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_prismatic/joint_prismatic.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_prismatic/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_prismatic_no_axis
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_prismatic_no_axis/joint_prismatic_no_axis.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_prismatic_no_axis/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute/joint_revolute.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute2
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute2/joint_revolute2.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute2/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_axis
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_axis/joint_revolute_axis.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_axis/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_axis_in_frame
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_axis_in_frame/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_axis_in_frame/joint_revolute_axis_in_frame.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_default_limits
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_default_limits/joint_revolute_default_limits.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_default_limits/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_two_joints_two_links
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_two_joints_two_links/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_revolute_two_joints_two_links/joint_revolute_two_joints_two_links.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_screw
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_screw/joint_screw.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_screw/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_universal
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_universal/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/joint_universal/joint_universal.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_inertia
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_inertia/link_inertia.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_inertia/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_light_point
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_light_point/link_light_point.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_light_point/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_multiple_collisions
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_multiple_collisions/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_multiple_collisions/link_multiple_collisions.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_multiple_visuals
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_multiple_visuals/link_multiple_visuals.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_multiple_visuals/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_sensor_imu
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_sensor_imu/link_sensor_imu.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/link_sensor_imu/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/material_blinn_phong
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/material_blinn_phong/material_blinn_phong.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/material_blinn_phong/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/material_dynamic_lights
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/material_dynamic_lights/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/material_dynamic_lights/material_dynamic_lights.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/model_two_models
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/model_two_models/model_two_models.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/model_two_models/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/model_zero_models
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/model_zero_models/model_zero_models.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/model_zero_models/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_chain
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_chain/pose_chain.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_chain/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_collision
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_collision/pose_collision.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_collision/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_collision_in_frame
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_collision_in_frame/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_collision_in_frame/pose_collision_in_frame.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_inertial
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_inertial/pose_inertial.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_inertial/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_inertial_in_frame
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_inertial_in_frame/pose_inertial_in_frame.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_inertial_in_frame/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_joint
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_joint/pose_joint.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_joint/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_joint_all
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_joint_all/pose_joint_all.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_joint_all/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_joint_in_frame
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_joint_in_frame/pose_joint_in_frame.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_joint_in_frame/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_link
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_link/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_link/pose_link.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_link_all
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_link_all/pose_link_all.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_link_all/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_link_in_frame
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_link_in_frame/pose_link_in_frame.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_link_in_frame/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_model
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_model/pose_model.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_model/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_visual
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_visual/pose_visual.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_visual/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_visual_in_frame
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_visual_in_frame/model.config
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/models/pose_visual_in_frame/pose_visual_in_frame.sdf
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/cmake/sdformat_test_filesConfig.cmake
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/cmake/sdformat_test_filesConfigVersion.cmake
+-- Installing: /Users/srimmanmaheswaran/nidar_ws/install/sdformat_test_files/share/sdformat_test_files/cmake/sdformat_test_files_functions.cmake

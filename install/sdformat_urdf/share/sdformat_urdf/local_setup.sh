@@ -1,0 +1,1 @@
+/Users/srimmanmaheswaran/nidar_ws/build/sdformat_urdf/ament_cmake_environment_hooks/local_setup.sh
